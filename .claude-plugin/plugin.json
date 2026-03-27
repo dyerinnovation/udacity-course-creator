@@ -1,0 +1,6 @@
+{
+  "name": "udacity-course-creator",
+  "description": "Skills for building Udacity course content: exercises, demos, lectures, slides, quiz upload, and lecture resources upload.",
+  "version": "1.4.0",
+  "author": { "name": "Jonathan Dyer" }
+}

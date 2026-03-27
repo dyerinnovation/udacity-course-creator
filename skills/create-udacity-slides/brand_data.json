@@ -1,0 +1,442 @@
+{
+  "source_file": "Examples_and_Guidelines/Guidelines/Udacity_Teaching_Slides_Guidelines.pptx",
+  "colors": {
+    "dark1": "#0B0B0B",
+    "light1": "#FFFFFF",
+    "dark2": "#171A53",
+    "light2": "#F6F6F6",
+    "accent1": "#2015FF",
+    "accent2": "#00C5A1",
+    "accent3": "#DBE2E8",
+    "accent4": "#BDEA09",
+    "accent5": "#6597FF",
+    "accent6": "#B181FF",
+    "hyperlink": "#2015FF",
+    "followed_hyperlink": "#0097A7"
+  },
+  "fonts": {
+    "heading": "Arial",
+    "body": "Arial"
+  },
+  "slide_layouts": [
+    {
+      "file": "slideLayout1.xml",
+      "name": "TITLE_1",
+      "placeholders": [
+        {
+          "type": "ctrTitle",
+          "index": ""
+        },
+        {
+          "type": "subTitle",
+          "index": "1"
+        }
+      ]
+    },
+    {
+      "file": "slideLayout10.xml",
+      "name": "CUSTOM_14",
+      "placeholders": [
+        {
+          "type": "body",
+          "index": "1"
+        }
+      ]
+    },
+    {
+      "file": "slideLayout11.xml",
+      "name": "CUSTOM_5",
+      "placeholders": []
+    },
+    {
+      "file": "slideLayout12.xml",
+      "name": "CUSTOM_7",
+      "placeholders": []
+    },
+    {
+      "file": "slideLayout13.xml",
+      "name": "CUSTOM_6",
+      "placeholders": []
+    },
+    {
+      "file": "slideLayout14.xml",
+      "name": "TITLE_ONLY_1_1_1_1_1_1",
+      "placeholders": []
+    },
+    {
+      "file": "slideLayout2.xml",
+      "name": "TITLE_AND_BODY_1_1",
+      "placeholders": [
+        {
+          "type": "title",
+          "index": ""
+        },
+        {
+          "type": "body",
+          "index": "1"
+        }
+      ]
+    },
+    {
+      "file": "slideLayout3.xml",
+      "name": "TITLE_ONLY_1_1_1",
+      "placeholders": [
+        {
+          "type": "title",
+          "index": ""
+        }
+      ]
+    },
+    {
+      "file": "slideLayout4.xml",
+      "name": "TITLE_AND_BODY_1_1_1_3",
+      "placeholders": [
+        {
+          "type": "body",
+          "index": "1"
+        },
+        {
+          "type": "subTitle",
+          "index": "2"
+        },
+        {
+          "type": "title",
+          "index": ""
+        },
+        {
+          "type": "body",
+          "index": "3"
+        }
+      ]
+    },
+    {
+      "file": "slideLayout5.xml",
+      "name": "TITLE_AND_BODY_1_1_1_2",
+      "placeholders": [
+        {
+          "type": "body",
+          "index": "1"
+        },
+        {
+          "type": "subTitle",
+          "index": "2"
+        },
+        {
+          "type": "title",
+          "index": ""
+        },
+        {
+          "type": "body",
+          "index": "3"
+        }
+      ]
+    },
+    {
+      "file": "slideLayout6.xml",
+      "name": "CUSTOM_11",
+      "placeholders": [
+        {
+          "type": "body",
+          "index": "1"
+        },
+        {
+          "type": "subTitle",
+          "index": "2"
+        },
+        {
+          "type": "body",
+          "index": "3"
+        },
+        {
+          "type": "subTitle",
+          "index": "4"
+        }
+      ]
+    },
+    {
+      "file": "slideLayout7.xml",
+      "name": "CUSTOM_11_1",
+      "placeholders": [
+        {
+          "type": "body",
+          "index": "1"
+        },
+        {
+          "type": "subTitle",
+          "index": "2"
+        },
+        {
+          "type": "body",
+          "index": "3"
+        },
+        {
+          "type": "subTitle",
+          "index": "4"
+        },
+        {
+          "type": "body",
+          "index": "5"
+        },
+        {
+          "type": "subTitle",
+          "index": "6"
+        },
+        {
+          "type": "title",
+          "index": ""
+        }
+      ]
+    },
+    {
+      "file": "slideLayout8.xml",
+      "name": "TITLE_AND_BODY_1_1_1_1",
+      "placeholders": [
+        {
+          "type": "body",
+          "index": "1"
+        }
+      ]
+    },
+    {
+      "file": "slideLayout9.xml",
+      "name": "TITLE_AND_BODY_1_1_1_1_2",
+      "placeholders": [
+        {
+          "type": "body",
+          "index": "1"
+        },
+        {
+          "type": "body",
+          "index": "2"
+        }
+      ]
+    }
+  ],
+  "slide_masters": [
+    {
+      "file": "slideMaster1.xml",
+      "name": "simple-light-2"
+    }
+  ],
+  "sample_slides": [
+    {
+      "file": "slide1.xml",
+      "text_content": [
+        "Udacity PowerPoint Brand Guidelines"
+      ],
+      "shapes": [],
+      "shape_count": 2
+    },
+    {
+      "file": "slide2.xml",
+      "text_content": [
+        "A",
+        "headshot",
+        "is when the students see you on camera."
+      ],
+      "shapes": [],
+      "shape_count": 1
+    },
+    {
+      "file": "slide3.xml",
+      "text_content": [],
+      "shapes": [],
+      "shape_count": 0
+    },
+    {
+      "file": "slide4.xml",
+      "text_content": [
+        "Build the understanding of the skill and how it can be applied. This can include:",
+        "Defining the skill",
+        "Explaining when the skill can be used",
+        "Relating the skill to known skills or concepts",
+        "Using analogies to build links with existing knowledge",
+        "Addressing any common misconceptions",
+        "Connect the new skill with existing knowledge",
+        "Conceptual Understanding",
+        "Build Intuition"
+      ],
+      "shapes": [],
+      "shape_count": 4
+    },
+    {
+      "file": "slide5.xml",
+      "text_content": [],
+      "shapes": [],
+      "shape_count": 4
+    },
+    {
+      "file": "slide6.xml",
+      "text_content": [
+        "The introduction should be snappy and engaging. Your into should briefly cover:",
+        "What skill will the learner attain?",
+        "What will they be able to do after this lesson?",
+        "Why would a student want to learn this skill?",
+        "Why should I",
+        "learn this skill?",
+        "Lesson Intro",
+        "Engage the Learner"
+      ],
+      "shapes": [],
+      "shape_count": 4
+    },
+    {
+      "file": "slide7.xml",
+      "text_content": [
+        "For a technical skill",
+        ", the demo should be done using a code editor or other real-world tooling.",
+        "For a non-technical skill,",
+        "walk the learner through the solution to a problem.",
+        "In either case:",
+        "Use a real-world example or scenario.",
+        "Break the skill down into manageable steps.",
+        "Highlight places where mistakes can happen.",
+        "Includes techniques for troubleshooting.",
+        "Solve a real-world problem with the skill.",
+        "Demonstration",
+        "Show us how!"
+      ],
+      "shapes": [],
+      "shape_count": 4
+    },
+    {
+      "file": "slide8.xml",
+      "text_content": [
+        "Briefly review:",
+        "The key learnings of the lesson",
+        "What the learner can do now that they have learned this skill",
+        "Send the learner off",
+        "to practice the skill in the real world",
+        "Recap",
+        "Celebrate the Skill!"
+      ],
+      "shapes": [],
+      "shape_count": 4
+    },
+    {
+      "file": "slide9.xml",
+      "text_content": [
+        "RECORDING YOUR",
+        "DEMO VIDEO IS OPTIONAL!",
+        "If your demo is too long for a 5-7 minute lesson, please share an outline or description here instead of recording it."
+      ],
+      "shapes": [],
+      "shape_count": 2
+    },
+    {
+      "file": "slide10.xml",
+      "text_content": [
+        "Briefly review:",
+        "The key learnings of the lesson",
+        "What the learner can do now that they have learned this skill",
+        "Send the learner off",
+        "to practice the skill in the real world",
+        "Recap",
+        "Celebrate the Skill!"
+      ],
+      "shapes": [],
+      "shape_count": 4
+    },
+    {
+      "file": "slide11.xml",
+      "text_content": [],
+      "shapes": [],
+      "shape_count": 4
+    },
+    {
+      "file": "slide12.xml",
+      "text_content": [
+        "Slide Templates"
+      ],
+      "shapes": [],
+      "shape_count": 1
+    },
+    {
+      "file": "slide13.xml",
+      "text_content": [
+        "Slide Templates",
+        "In this section, you will see the following slide templates:",
+        "Bullets Full Card",
+        "Half Card (2 Options)",
+        "Dual and Triple Card",
+        "Quote Full Screen",
+        "Bullets Half Card Left or Right",
+        "Over the Shoulder Box",
+        "Animation",
+        "In the speaker notes section of each slide, you will find sample use cases for each layout.",
+        "Copy the slides you don\u2019t need and replace the speaker notes with those for your own video."
+      ],
+      "shapes": [],
+      "shape_count": 4
+    },
+    {
+      "file": "slide14.xml",
+      "text_content": [],
+      "shapes": [],
+      "shape_count": 0
+    },
+    {
+      "file": "slide15.xml",
+      "text_content": [],
+      "shapes": [],
+      "shape_count": 2
+    },
+    {
+      "file": "slide16.xml",
+      "text_content": [],
+      "shapes": [],
+      "shape_count": 4
+    },
+    {
+      "file": "slide17.xml",
+      "text_content": [],
+      "shapes": [],
+      "shape_count": 4
+    },
+    {
+      "file": "slide18.xml",
+      "text_content": [],
+      "shapes": [],
+      "shape_count": 4
+    },
+    {
+      "file": "slide19.xml",
+      "text_content": [],
+      "shapes": [],
+      "shape_count": 7
+    },
+    {
+      "file": "slide20.xml",
+      "text_content": [],
+      "shapes": [],
+      "shape_count": 1
+    },
+    {
+      "file": "slide21.xml",
+      "text_content": [],
+      "shapes": [],
+      "shape_count": 2
+    },
+    {
+      "file": "slide22.xml",
+      "text_content": [],
+      "shapes": [],
+      "shape_count": 1
+    },
+    {
+      "file": "slide23.xml",
+      "text_content": [
+        "Best Practices for Creating Demos",
+        "Keep demo videos separate from the conceptual, slide-based videos, in case demos go out of date in the future."
+      ],
+      "shapes": [],
+      "shape_count": 2
+    }
+  ],
+  "notes": [
+    "Colors extracted from theme XML - verify hex values match brand guidelines",
+    "Fonts extracted from theme - may need manual verification of sizes/weights",
+    "Slide layouts show placeholder structure - customize as needed",
+    "Sample slides show example content from the template"
+  ]
+}
